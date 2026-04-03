@@ -14,7 +14,7 @@ app.use(bodyParser.json());
 app.use(cors());
 
 
-// Serve static files (your CSS file)
+// Serve static files i.e CSS Files
 app.use(express.static('public'));
 
 client.connect((err) => {
